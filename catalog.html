@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — LAR Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LAR</a>
+    <nav class="nav">
+      <a class="active" href="catalog.html">Каталог</a>
+      <a href="about.html">О бренде</a>
+      <a href="contact.html">Контакты</a>
+      <button id="cartButton" class="cart-button">Корзина <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Каталог</h1>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Поиск по названию..." />
+      <select id="filterCategory">
+        <option value="">Все категории</option>
+      </select>
+      <select id="sortBy">
+        <option value="popular">Популярное</option>
+        <option value="price_asc">Цена: по возрастанию</option>
+        <option value="price_desc">Цена: по убыванию</option>
+        <option value="name_asc">Название: A–Z</option>
+      </select>
+    </div>
+    <div id="products" class="grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> LAR</small>
+    </div>
+  </footer>
+
+  <div id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Корзина</h3>
+      <button id="closeCart" class="icon-button" aria-label="Закрыть">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="totals">
+        <span>Итого:</span><strong id="cartTotal">0</strong>
+      </div>
+      <button id="whatsappCheckout" class="btn">Оформить в WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

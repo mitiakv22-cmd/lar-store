@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О бренде — LAR Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LAR</a>
+    <nav class="nav">
+      <a href="catalog.html">Каталог</a>
+      <a class="active" href="about.html">О бренде</a>
+      <a href="contact.html">Контакты</a>
+      <button id="cartButton" class="cart-button">Корзина <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main class="container prose">
+    <h1>О LAR</h1>
+    <p>Мы создаём кожаные изделия вручную малыми партиями. Каждый шов и кромка — про аккуратность, функциональность и честные материалы.</p>
+    <p>Философия: меньше, но лучше. Нейтральные цвета, тактильные ощущения, долговечность.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> LAR</small>
+    </div>
+  </footer>
+
+  <div id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Корзина</h3>
+      <button id="closeCart" class="icon-button" aria-label="Закрыть">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="totals">
+        <span>Итого:</span><strong id="cartTotal">0</strong>
+      </div>
+      <button id="whatsappCheckout" class="btn">Оформить в WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

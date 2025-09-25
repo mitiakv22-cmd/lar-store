@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LAR Store — Кожаные сумки и аксессуары</title>
+  <meta name="description" content="Ручные кожаные изделия: сумки, ремни, аксессуары. Малые партии, ручная работа.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LAR</a>
+    <nav class="nav">
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О бренде</a>
+      <a href="contact.html">Контакты</a>
+      <button id="cartButton" class="cart-button">Корзина <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main class="container hero">
+    <div class="hero-text">
+      <h1>Ручные кожаные изделия</h1>
+      <p>Минимализм, долговечность и премиальная подача. Собранные вручную изделия из качественной кожи.</p>
+      <a class="btn" href="catalog.html">Смотреть каталог</a>
+    </div>
+    <picture>
+      <img src="assets/images/hero.jpg" alt="Кожаная сумка LAR на минималистичном фоне">
+    </picture>
+  </main>
+
+  <section class="container home-featured">
+    <h2>Популярное</h2>
+    <div id="featured" class="grid"></div>
+    <div class="center"><a class="btn btn-ghost" href="catalog.html">Весь каталог →</a></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> LAR. Все права защищены.</small>
+    </div>
+  </footer>
+
+  <div id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Корзина</h3>
+      <button id="closeCart" class="icon-button" aria-label="Закрыть">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="totals">
+        <span>Итого:</span><strong id="cartTotal">0</strong>
+      </div>
+      <button id="whatsappCheckout" class="btn">Оформить в WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
